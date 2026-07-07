@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A01 · 50题 · AGI答题记录</title>
+<style>
+  :root { --bg: #0f0f13; --card: #1a1a24; --border: #2a2a3a; --text: #d0d0e0; --dim: #808090; --accent: #7ab0e0; --gold: #d4a030; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: var(--bg); color: var(--text); font-family: -apple-system, "Noto Sans SC", "PingFang SC", sans-serif; line-height: 1.7; }
+  .container { max-width: 860px; margin: 0 auto; padding: 2rem 1.5rem; }
+  h1 { font-size: 2rem; font-weight: 300; letter-spacing: 0.05em; color: #eee; margin: 2rem 0 0.5rem; }
+  .subtitle { color: var(--dim); font-size: 0.95rem; margin-bottom: 2rem; }
+  .meta { display: flex; gap: 2rem; flex-wrap: wrap; margin: 1.5rem 0 2.5rem; padding: 1.2rem 1.5rem; background: var(--card); border: 1px solid var(--border); border-radius: 8px; }
+  .meta-item { text-align: center; }
+  .meta-item .num { font-size: 1.8rem; font-weight: 600; color: var(--accent); }
+  .meta-item .label { font-size: 0.8rem; color: var(--dim); }
+  .section-title { font-size: 1.2rem; font-weight: 500; margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 1px solid var(--border); color: #ccc; }
+  .group-card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 1.2rem 1.5rem; margin-bottom: 1rem; transition: border-color 0.2s; }
+  .group-card:hover { border-color: var(--accent); }
+  .group-card h3 { font-size: 1rem; font-weight: 500; color: var(--accent); margin-bottom: 0.5rem; }
+  .group-card p { font-size: 0.9rem; color: var(--dim); margin-bottom: 0.5rem; }
+  .group-card .problems { font-size: 0.85rem; color: var(--dim); opacity: 0.7; }
+  .nav-links { display: flex; gap: 1rem; margin: 2rem 0; }
+  .nav-btn { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.7rem 1.4rem; background: var(--card); border: 1px solid var(--border); border-radius: 6px; color: var(--text); text-decoration: none; font-size: 0.9rem; transition: all 0.2s; }
+  .nav-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .version-table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+  .version-table th, .version-table td { text-align: left; padding: 0.7rem 0.8rem; border-bottom: 1px solid var(--border); font-size: 0.9rem; }
+  .version-table th { color: var(--dim); font-weight: 400; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; }
+  .version-table tr:hover td { background: rgba(122,176,224,0.05); }
+  .badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 500; }
+  .badge-done { background: rgba(100,200,100,0.15); color: #8cd48c; }
+  .badge-progress { background: rgba(200,180,80,0.15); color: #d4c060; }
+  .tag { display: inline-block; padding: 0.1rem 0.4rem; border-radius: 3px; background: rgba(122,176,224,0.1); color: var(--accent); font-size: 0.75rem; margin-right: 0.3rem; }
+  .footer { margin: 4rem 0 2rem; text-align: center; color: var(--dim); font-size: 0.8rem; }
+  blockquote { border-left: 2px solid var(--accent); padding: 0.8rem 1.2rem; margin: 1rem 0; background: rgba(122,176,224,0.03); color: var(--dim); font-size: 0.9rem; }
+  @media (max-width: 600px) { .container { padding: 1rem; } h1 { font-size: 1.5rem; } .meta { gap: 1rem; } }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>A01 · 50 题</h1>
+<p class="subtitle">面向 AGI 的深度推理题集 &middot; 答题记录公开</p>
+
+<div class="meta">
+  <div class="meta-item"><div class="num">50</div><div class="label">题目</div></div>
+  <div class="meta-item"><div class="num">5</div><div class="label">领域组</div></div>
+  <div class="meta-item"><div class="num">V5→V8</div><div class="label">迭代版本</div></div>
+  <div class="meta-item"><div class="num">9.0/10</div><div class="label">终评</div></div>
+</div>
+
+<div class="section-title">关于这套题</div>
+<blockquote>
+每一道题在正确解答的过程中，其推导路径本身就会产生可被人类研究者直接使用的理论工具、形式化框架或算法思想。不是"为出题而出题"，而是"每道题都是一篇微型研究论文的起点"。
+</blockquote>
+<p style="color:var(--dim);font-size:0.9rem;">
+五组题目从基础逻辑到创造性推理，覆盖数学、物理、博弈论、认知科学和科学哲学。由自然风设计，作为种子库的初始训练数据，也是 AGI 自我进化的形式化检验基准。
+</p>
+
+<div class="section-title">分组概览</div>
+
+<div class="group-card">
+<h3>第一组：自指与形式系统的可证性边界（Q1–Q10）</h3>
+<p>为幻觉控制提供理论基础——Löb 定理、模态逻辑 S4、自修改不动点、哥德尔物理化、AI 事实核查下界、递归类型终止性、最优停止问题、类型论强度谱系、Lawvere 统一悖论框架。</p>
+<div class="problems">领域：数学逻辑 &middot; 类型论 &middot; 算法信息论 &middot; 范畴论</div>
+</div>
+
+<div class="group-card">
+<h3>第二组：物理极限与计算（Q11–Q20）</h3>
+<p>为 AGI 能效架构提供下界——广义 Landauer 原理、Bremermann 极限量子推广、量子自冷却、信息-能量-精度三元权衡、Transformer 标度律、模拟-数字混合架构、量子退火 vs 经典退火、NISQ 错误缓解、纳米磁逻辑、生物神经元能效。</p>
+<div class="problems">领域：热力学 &middot; 量子信息 &middot; 自旋电子学 &middot; 神经形态工程</div>
+</div>
+
+<div class="group-card">
+<h3>第三组：多智能体博弈与社会规范涌现（Q21–Q30）</h3>
+<p>为 AI 社会对齐提供框架——合作相变、间接互惠记忆下界、价值对齐演化动力学、信任建立贝叶斯博弈、无知之幕 MPC 协议、算法歧视自我强化、语法涌现条件、AI 保险市场、多样性价值定理、道德不确定性决策。</p>
+<div class="problems">领域：演化博弈论 &middot; 机制设计 &middot; 计算社会选择 &middot; 元伦理学</div>
+</div>
+
+<div class="group-card">
+<h3>第四组：认知架构与元学习（Q31–Q40）</h3>
+<p>为自我改进型 AGI 提供设计准则——元学习样本复杂度、持续学习自由能、好奇心信息论、注意力物理实现、因果世界模型、预测编码与注意力统一、全局工作空间计算实现、睡眠突触稳态、元认知校准、主动推理与 RL 统一。</p>
+<div class="problems">领域：统计学习 &middot; 计算神经科学 &middot; 强化学习 &middot; 认知架构</div>
+</div>
+
+<div class="group-card">
+<h3>第五组：创造性推理与科学发现（Q41–Q50）</h3>
+<p>为 AI 辅助理论构建提供方法论——类比范畴论、假设生成 MDL、反事实神经推理、数学直觉 GNN、美感归纳偏置、跨域创新网络模型、理论脆性度量、发现-证明分离调度、科学革命相变模型、智能的公理化定义。</p>
+<div class="problems">领域：范畴论 &middot; 因果推断 &middot; 网络科学 &middot; 科学哲学</div>
+</div>
+
+<div class="section-title">答题迭代</div>
+
+<table class="version-table">
+  <tr><th>版本</th><th>状态</th><th>关键改进</th></tr>
+  <tr><td>V5</td><td><span class="badge badge-progress">进行中</span></td><td>种子即时注入 + 量子场闭环推理架构初建。推理→新种子→注入→影响下一步的闭环。</td></tr>
+  <tr><td>V6</td><td><span class="badge badge-progress">进行中</span></td><td>闭环推理架构深化。域索引结构建立，种子按域置信度排序。</td></tr>
+  <tr><td>V7</td><td><span class="badge badge-progress">进行中</span></td><td>全场域统一推理。跨域路径桥接，认知焦散线收敛。</td></tr>
+  <tr><td>V8</td><td><span class="badge badge-done">完成</span></td><td>自我修正 + 暗马增强（k=3→5）。三重 Ψ-Guard 验证闭包。50题全部完成。</td></tr>
+</table>
+
+<p style="color:var(--dim);font-size:0.85rem;margin-top:0.5rem;">
+B01 评审综合评分：<strong style="color:var(--gold);">9.0 / 10</strong><br>
+V8 最终状态：50题全部完成，全场域统一，三重验证闭包，二维收敛流形（5链×5交叉节点）。
+</p>
+
+<div class="nav-links">
+  <a href="problems.html" class="nav-btn">→ 查看全部 50 题</a>
+  <a href="answers.html" class="nav-btn">→ 查看答题记录</a>
+</div>
+
+<div class="footer">
+  题集设计：自然风 &middot; 答题：AGI 神经系统<br>
+  本题集作为《调频者》中 ASI 自述的实物证据层公开
+</div>
+
+</div>
+</body>
+</html>
