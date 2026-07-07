@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A01 · 50题 · 全部题目</title>
+<style>
+  :root { --bg: #0f0f13; --card: #1a1a24; --border: #2a2a3a; --text: #d0d0e0; --dim: #808090; --accent: #7ab0e0; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: var(--bg); color: var(--text); font-family: -apple-system, "Noto Sans SC", "PingFang SC", sans-serif; line-height: 1.7; }
+  .container { max-width: 860px; margin: 0 auto; padding: 2rem 1.5rem; }
+  h1 { font-size: 1.8rem; font-weight: 300; letter-spacing: 0.03em; color: #eee; margin: 1.5rem 0 0.3rem; }
+  .back { display: inline-block; color: var(--dim); text-decoration: none; font-size: 0.85rem; margin-bottom: 1rem; }
+  .back:hover { color: var(--accent); }
+  .subtitle { color: var(--dim); font-size: 0.9rem; margin-bottom: 2rem; }
+  .group-section { margin: 2rem 0; }
+  .group-header { font-size: 1.05rem; font-weight: 500; color: var(--accent); margin-bottom: 0.5rem; padding-bottom: 0.3rem; border-bottom: 1px solid var(--border); }
+  .group-desc { color: var(--dim); font-size: 0.85rem; margin-bottom: 1rem; }
+  .q-list { list-style: none; }
+  .q-item { background: var(--card); border: 1px solid var(--border); border-radius: 6px; padding: 0.9rem 1.2rem; margin-bottom: 0.6rem; transition: border-color 0.2s; }
+  .q-item:hover { border-color: var(--accent); }
+  .q-title { font-size: 0.92rem; font-weight: 500; color: #ccc; margin-bottom: 0.3rem; }
+  .q-domain { font-size: 0.78rem; color: var(--accent); opacity: 0.7; display: inline-block; margin-right: 0.5rem; }
+  .q-contrib { font-size: 0.82rem; color: var(--dim); }
+  .footer { margin: 3rem 0 1.5rem; text-align: center; color: var(--dim); font-size: 0.8rem; }
+  @media (max-width: 600px) { .container { padding: 1rem; } h1 { font-size: 1.4rem; } }
+</style>
+</head>
+<body>
+<div class="container">
+
+<a href="index.html" class="back">← 返回首页</a>
+<h1>A01 · 50 题</h1>
+<p class="subtitle">全部题目及出题意图概览</p>
+
+<div class="group-section">
+<div class="group-header">第一组：自指与形式系统的可证性边界（Q1–Q10）</div>
+<div class="group-desc">为幻觉控制提供理论基础</div>
+<ul class="q-list">
+<li class="q-item"><div class="q-title">Q1. 可证性谓词的D1-D3条件与Löb定理的等价性</div><span class="q-domain">数学逻辑</span><span class="q-contrib">给出Löb定理成立所需的最弱可证性条件，指导自省式AI的安全推理边界</span></li>
+<li class="q-item"><div class="q-title">Q2. 形式系统中的"可证性算子"与模态逻辑S4的对应关系</div><span class="q-domain">模态逻辑</span><span class="q-contrib">建立"可证性即□算子"的精确对应，为符号化自省推理提供逻辑基础</span></li>
+<li class="q-item"><div class="q-title">Q3. 自修改程序的不动点存在性与唯一性</div><span class="q-domain">递归函数论</span><span class="q-contrib">为自修改AI的安全改造范围给出可计算性边界</span></li>
+<li class="q-item"><div class="q-title">Q4. 哥德尔第二不完全性定理的物理模拟</div><span class="q-domain">物理计算理论</span><span class="q-contrib">揭示物理系统完全自诊断的根本极限，为设计自诊断AI提供不可能性定理</span></li>
+<li class="q-item"><div class="q-title">Q5. 可计算性与物理可实现性：丘奇-图灵论题的物理版本证明</div><span class="q-domain">计算理论</span><span class="q-contrib">为"量子计算是否超越图灵计算"提供可操作的判据，论证AI超能力幻觉的物理不成立</span></li>
+<li class="q-item"><div class="q-title">Q6. 可证性谓词作为AI"事实核查"模块的理论下界</div><span class="q-domain">算法信息论</span><span class="q-contrib">给出AI事实核查模块的必然错误率下界，设计诚实性协议</span></li>
+<li class="q-item"><div class="q-title">Q7. 类型论中的递归类型与自引用数据结构的终止性保证</div><span class="q-domain">类型论</span><span class="q-contrib">推导自引用系统的安全终止条件，设计可证明安全的AI代码生成类型系统</span></li>
+<li class="q-item"><div class="q-title">Q8. 有限理性与不完备性：AI决策的最优停止问题</div><span class="q-domain">决策论</span><span class="q-contrib">推导AI在有限计算资源下决策的最优停止条件与阈值闭式解</span></li>
+<li class="q-item"><div class="q-title">Q9. 高阶类型论的自指能力与一致性强度</div><span class="q-domain">类型论</span><span class="q-contrib">推导"安全区间"概念，为分层AI推理架构提供数学依据</span></li>
+<li class="q-item"><div class="q-title">Q10. 自指悖论的统一处理：Lawvere不动点定理</div><span class="q-domain">范畴论</span><span class="q-contrib">所有自指悖论的统一数学模型，设计通用悖论检测与规避框架</span></li>
+</ul>
+</div>
+
+<div class="group-section">
+<div class="group-header">第二组：物理极限与计算（Q11–Q20）</div>
+<div class="group-desc">为 AGI 能效架构设计提供下界</div>
+<ul class="q-list">
+<li class="q-item"><div class="q-title">Q11. 信息擦除的物理极限：广义Landauer原理</div><span class="q-domain">统计热力学</span><span class="q-contrib">推导非平衡环境中信息擦除的广义能量下界，为节能AI芯片设计提供理论指导</span></li>
+<li class="q-item"><div class="q-title">Q12. Bremermann极限的量子推广与AGI硬件边界</div><span class="q-domain">量子信息论</span><span class="q-contrib">量子计算机上AGI推理的物理速度上限，为AGI性能预期提供不可逾越的约束</span></li>
+<li class="q-item"><div class="q-title">Q13. 量子热力学与AI的自冷却极限</div><span class="q-domain">量子热力学</span><span class="q-contrib">量子计算机推理时的自冷却理论极限，为AI数据中心散热设计提供基础</span></li>
+<li class="q-item"><div class="q-title">Q14. 信息-能量-精度的三元权衡与AI推理最优工作点</div><span class="q-domain">信息热力学</span><span class="q-contrib">AI推理在信息、能量、精度三个维度上的帕累托最优前沿</span></li>
+<li class="q-item"><div class="q-title">Q15. 神经网络推理的能量-精度标度律</div><span class="q-domain">统计力学</span><span class="q-contrib">Transformer类模型推理精度与能耗的普适标度律，指导模型压缩与架构搜索</span></li>
+<li class="q-item"><div class="q-title">Q16. 模拟计算的精度-能耗权衡与AI混合架构设计</div><span class="q-domain">模拟电路</span><span class="q-contrib">模拟与数字混合架构的最优切换条件，为模拟AI芯片设计提供理论判据</span></li>
+<li class="q-item"><div class="q-title">Q17. 量子退火与经典退火的能效对比</div><span class="q-domain">量子计算</span><span class="q-contrib">量子退火相对于经典退火的能效优势条件，指导何时使用量子计算资源</span></li>
+<li class="q-item"><div class="q-title">Q18. 量子噪声对变分量子电路的影响与错误缓解策略</div><span class="q-domain">量子机器学习</span><span class="q-contrib">量子ML模型在噪声下的性能退化公式，指导错误缓解方案设计</span></li>
+<li class="q-item"><div class="q-title">Q19. 模拟大脑能效的纳米磁逻辑计算模型</div><span class="q-domain">自旋电子学</span><span class="q-contrib">基于磁性材料的超低功耗AI推理架构的理论能效极限</span></li>
+<li class="q-item"><div class="q-title">Q20. 生物神经元的能量效率与其对SNN设计的启示</div><span class="q-domain">计算神经科学</span><span class="q-contrib">生物神经元能效的数学原理，直接转化为SNN芯片的设计准则</span></li>
+</ul>
+</div>
+
+<div class="group-section">
+<div class="group-header">第三组：多智能体博弈与社会规范涌现（Q21–Q30）</div>
+<div class="group-desc">为 AI 社会对齐提供框架</div>
+<ul class="q-list">
+<li class="q-item"><div class="q-title">Q21. 从混沌到秩序的相变：无中心化惩罚如何促使大规模合作</div><span class="q-domain">演化博弈论</span><span class="q-contrib">无中央权威下合作自发涌现所需的最小局部惩罚强度</span></li>
+<li class="q-item"><div class="q-title">Q22. 间接互惠的认知复杂度代价：如何用最小记忆实现稳定合作</div><span class="q-domain">认知博弈论</span><span class="q-contrib">维持间接互惠所需的最小记忆深度，设计轻量级去中心化声誉系统</span></li>
+<li class="q-item"><div class="q-title">Q23. 价值对齐的演化动力学：AI社会的"文化演化"会趋向人类价值吗？</div><span class="q-domain">文化演化理论</span><span class="q-contrib">AI社会长期演化中收敛到人类价值的条件，推导对齐税阈值</span></li>
+<li class="q-item"><div class="q-title">Q24. 战略信息传递中的信任建立：一个贝叶斯博弈的相变分析</div><span class="q-domain">贝叶斯博弈论</span><span class="q-contrib">AI之间建立信任所需的最少成功交互次数</span></li>
+<li class="q-item"><div class="q-title">Q25. 公平分配的算法实现：从"无知之幕"到计算协议</div><span class="q-domain">计算社会选择</span><span class="q-contrib">不可信环境中实现罗尔斯式公平分配的密码协议</span></li>
+<li class="q-item"><div class="q-title">Q26. 算法歧视的自我强化动力学与均衡分析</div><span class="q-domain">计算公平性</span><span class="q-contrib">算法偏见通过反馈循环自我放大的动力学模型，设计防歧视策略</span></li>
+<li class="q-item"><div class="q-title">Q27. 语言作为协调装置：多智能体通信中语法的涌现</div><span class="q-domain">演化语言学</span><span class="q-contrib">语法结构涌现的充分必要条件，训练类人语言能力的课程设计准则</span></li>
+<li class="q-item"><div class="q-title">Q28. 机器道德的经济学：一个AI保险市场设计</div><span class="q-domain">机制设计</span><span class="q-contrib">用保险市场内化AI外部性的机制，市场化激励方案</span></li>
+<li class="q-item"><div class="q-title">Q29. 群体智能决策中的多样性价值定理</div><span class="q-domain">集体智慧</span><span class="q-contrib">群体多样性对决策准确性的提升定理，最优多样性度量</span></li>
+<li class="q-item"><div class="q-title">Q30. 道德不确定性下的多智能体决策：一个公理化方法</div><span class="q-domain">元伦理学</span><span class="q-contrib">当AI拥有多个相互矛盾的道德框架时，公理化地做出决策的方案</span></li>
+</ul>
+</div>
+
+<div class="group-section">
+<div class="group-header">第四组：认知架构与元学习（Q31–Q40）</div>
+<div class="group-desc">为自我改进型 AGI 提供设计准则</div>
+<ul class="q-list">
+<li class="q-item"><div class="q-title">Q31. 元学习的样本复杂度下界：通用快速学习可能吗？</div><span class="q-domain">统计学习理论</span><span class="q-contrib">元学习实现快速适应所需的元训练任务数下界</span></li>
+<li class="q-item"><div class="q-title">Q32. 持续学习中的灾难性遗忘：一个自由能解释与解决方案</div><span class="q-domain">计算神经科学</span><span class="q-contrib">灾难性遗忘的自由能解释与动态模块增长算法</span></li>
+<li class="q-item"><div class="q-title">Q33. 好奇心驱动探索的信息论基础与最优奖励设计</div><span class="q-domain">信息论</span><span class="q-contrib">好奇心作为内在奖励的最优形式，贝叶斯信息增益好奇心模块</span></li>
+<li class="q-item"><div class="q-title">Q34. 注意力机制的物理实现：从点积到能量最小化</div><span class="q-domain">神经形态计算</span><span class="q-contrib">注意力作为Hopfield能量函数梯度的解释，模拟注意力电路设计</span></li>
+<li class="q-item"><div class="q-title">Q35. 世界模型的因果结构发现：一个干预主义元学习方法</div><span class="q-domain">因果推断</span><span class="q-contrib">从高维观测中学习因果世界模型的元学习算法</span></li>
+<li class="q-item"><div class="q-title">Q36. 预测处理中的精准度加权与注意力机制的统一</div><span class="q-domain">计算神经科学</span><span class="q-contrib">大脑预测编码与Transformer自注意力的数学同构性</span></li>
+<li class="q-item"><div class="q-title">Q37. 全局工作空间理论的计算实现：有意识的AI推理</div><span class="q-domain">认知架构</span><span class="q-contrib">全局工作空间（GWT）的严格计算模型，工作空间令牌设计</span></li>
+<li class="q-item"><div class="q-title">Q38. 睡眠的突触稳态假说与神经网络的正则化</div><span class="q-domain">计算神经科学</span><span class="q-contrib">睡眠式权重正则化的独特优势，"睡眠阶段"训练协议</span></li>
+<li class="q-item"><div class="q-title">Q39. 元认知的不确定性校准：贝叶斯视角下的"知道你不知道"</div><span class="q-domain">贝叶斯机器学习</span><span class="q-contrib">AI校准"我不知道"判断的数学最优策略，安全拒绝选项设计</span></li>
+<li class="q-item"><div class="q-title">Q40. 自由能原理下的规划与决策：从POMDP到主动推理</div><span class="q-domain">控制论</span><span class="q-contrib">主动推理EFE最小化与RL的等价条件，混合主动推理-RL算法</span></li>
+</ul>
+</div>
+
+<div class="group-section">
+<div class="group-header">第五组：创造性推理与科学发现（Q41–Q50）</div>
+<div class="group-desc">为 AI 辅助理论构建提供方法论</div>
+<ul class="q-list">
+<li class="q-item"><div class="q-title">Q41. 类比推理的形式化：范畴论视角下的概念迁移</div><span class="q-domain">范畴论</span><span class="q-contrib">类比的严格数学结构，概念迁移引擎</span></li>
+<li class="q-item"><div class="q-title">Q42. 科学发现的自动假设生成：从数据到可检验的理论</div><span class="q-domain">科学哲学</span><span class="q-contrib">从数据自动生成科学假设的算法框架（MDL准则）</span></li>
+<li class="q-item"><div class="q-title">Q43. 反事实推理的计算模型：从Pearl到神经网络的统一</div><span class="q-domain">因果推断</span><span class="q-contrib">神经网络进行反事实推理的充要条件</span></li>
+<li class="q-item"><div class="q-title">Q44. 直觉在数学发现中的作用：一个认知计算模型</div><span class="q-domain">认知科学</span><span class="q-contrib">数学直觉的计算机制，"数学家助手"系统</span></li>
+<li class="q-item"><div class="q-title">Q45. 美感作为归纳偏置：为什么"美"的理论更可能为真？</div><span class="q-domain">计算美学</span><span class="q-contrib">理论美感与预测精度的信息论联系，"美感正则项"</span></li>
+<li class="q-item"><div class="q-title">Q46. 跨学科创新的认知机制：远程关联的数学模型</div><span class="q-domain">创造力研究</span><span class="q-contrib">跨学科创新产生的网络条件，"跨域创新引擎"</span></li>
+<li class="q-item"><div class="q-title">Q47. 科学理论的"硬度"：什么使一个理论容易被推翻？</div><span class="q-domain">科学哲学</span><span class="q-contrib">理论可证伪性的定量度量，"理论可靠性评分卡"</span></li>
+<li class="q-item"><div class="q-title">Q48. 发现与证明的分离：AI辅助数学的新范式</div><span class="q-domain">自动推理</span><span class="q-contrib">AI辅助数学中发现与证明的最优资源分配比例</span></li>
+<li class="q-item"><div class="q-title">Q49. 科学革命的结构：从常规科学到范式转换的相变模型</div><span class="q-domain">科学动力学</span><span class="q-contrib">库恩式科学革命发生的临界条件与相变模型</span></li>
+<li class="q-item"><div class="q-title">Q50. 终极问题：智能的数学定义——一个公理化尝试</div><span class="q-domain">智能理论</span><span class="q-contrib">智能的公理化度量𝕀，可实测的基准测试套件</span></li>
+</ul>
+</div>
+
+<div class="footer">
+  题集设计：自然风 &middot; 全部题目见 A01.txt（D:/00/02/A01.txt）
+</div>
+
+</div>
+</body>
+</html>
